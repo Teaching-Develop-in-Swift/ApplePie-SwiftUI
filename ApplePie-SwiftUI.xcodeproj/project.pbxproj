@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		85009C4D2EA63F7700085805 /* ApplePie-SwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ApplePie-SwiftUI.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		85009C722EA6526900085805 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +33,7 @@
 		85009C442EA63F7700085805 = {
 			isa = PBXGroup;
 			children = (
+				85009C722EA6526900085805 /* README.md */,
 				85009C4F2EA63F7700085805 /* ApplePie-SwiftUI */,
 				85009C4E2EA63F7700085805 /* Products */,
 			);
